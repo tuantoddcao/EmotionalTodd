@@ -10,7 +10,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}a{color:var(--brand);text-underline-offset:3px}header{border-bottom:1px solid var(--line);background:#fff}.nav{max-width:1180px;margin:auto;padding:17px 32px;display:flex;align-items:center;justify-content:space-between;gap:20px}.identity{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink)}.identity img{width:48px;height:48px;object-fit:contain;display:block}.brand{font-size:21px;line-height:1.1;font-weight:800;letter-spacing:-.8px;color:var(--brand)}.byline{display:block;font-size:13px;color:var(--muted);letter-spacing:.05em;margin-top:5px}.personal{font-size:13px;text-decoration:none;color:var(--brand);font-weight:600;padding:8px 0}.personal:hover{text-decoration:underline}
 main{max-width:1180px;margin:auto;padding:0 32px 35px}.intro{padding:40px 0 27px;border-bottom:3px solid var(--brand)}.intro h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(36px,4.75vw,62px);font-weight:400;line-height:1.04;letter-spacing:-2.4px;color:var(--brand);margin:0 0 15px}.intro p{max-width:880px;font-size:20px;line-height:1.65;margin:0;color:#47536c}.intro p strong{color:var(--brand)}
 h2{font-size:18px;line-height:1.35;color:var(--brand);margin:0 0 16px;font-weight:700;letter-spacing:-.25px}p{margin:0 0 12px;color:var(--muted)}.layout{display:grid;grid-template-columns:1.18fr 1fr;gap:0;margin-top:0}.card{padding:24px 0 22px;min-width:0}.card:first-child{padding-right:28px;border-right:1px solid var(--line)}.card:nth-child(2){padding-left:28px}.headerline,.actions,.tabs{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.headerline{justify-content:space-between}.headerline h2{margin-bottom:0}.tabs{margin:0 0 15px;border-bottom:1px solid var(--line);gap:24px}button,input,select{font:inherit}button{background:var(--brand);color:white;border:1px solid var(--brand);border-radius:3px;padding:10px 15px;cursor:pointer;font-weight:600;font-size:14px}button.secondary{background:white;color:var(--brand);border-color:#c4cce0}button:hover:not(:disabled){filter:brightness(.93)}button:disabled{opacity:.42;cursor:not-allowed}.tabs button{border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);border-radius:0;padding:9px 1px 10px;margin-bottom:-1px}.tabs button[aria-pressed=true]{color:var(--brand);border-bottom-color:var(--brand);font-weight:700}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #82a2ea;outline-offset:2px}
-.stage{background:#172746;aspect-ratio:16/9;border-radius:2px;position:relative;overflow:hidden;display:grid;place-items:center;color:#e6ebf6}.stage video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}.placeholder{position:relative;text-align:center;padding:24px;pointer-events:none;font-size:14px;letter-spacing:.02em}.placeholder:before{content:'';display:block;width:66px;height:50px;margin:0 auto 18px;border:1px solid #bbc9ed;background:radial-gradient(circle at center,transparent 0 11px,#bbc9ed 11.5px 12.5px,transparent 13px);border-radius:3px}.hidden{display:none!important}.status{display:block;color:var(--brand);font-size:12px;margin:10px 0 0;min-height:20px}.actions{margin-top:13px}.fieldrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.fieldrow label{font-size:12px;font-weight:700;color:#4e5c75}input[type=text],select{display:block;width:100%;padding:9px;border:1px solid #c9d1e1;border-radius:3px;background:white;color:var(--ink);margin-top:5px}.score{display:grid;grid-template-columns:82px 1fr 55px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #edf0f5;font-size:14px}.track{height:7px;background:#e7ebf3;overflow:hidden}.fill{height:100%;width:0%;transition:width .2s}.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:23px;padding:17px 0;border-top:2px solid var(--brand);border-bottom:1px solid var(--line)}.metric small{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:23px;line-height:1.5;color:var(--brand);letter-spacing:-.5px}.wide{grid-column:1/-1;border-top:1px solid var(--line);padding:22px 0}.chartwrap{height:235px;margin-top:12px}canvas{width:100%;height:100%;display:block}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin:15px 0 6px}.legend span:before{content:'';display:inline-block;background:var(--c);width:13px;height:3px;vertical-align:middle;margin-right:5px}.notice{font-size:13px;margin:12px 0 0;color:var(--muted);line-height:1.6}.consent{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted);margin:12px 0}.consent input{margin-top:3px;accent-color:var(--brand)}.lesson{padding:20px 23px;margin:0 0 24px;border-left:4px solid var(--brand);background:var(--bg)}.lesson h2{margin:0 0 7px;font-size:16px}.lesson p{font-size:14px;margin:0;max-width:900px}footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted);padding-top:17px;border-top:1px solid var(--line)}footer a{color:var(--brand)}@media(max-width:760px){.nav{padding:14px 18px}.identity img{width:40px;height:40px}.brand{font-size:18px}.personal{font-size:11px}main{padding:0 18px 25px}.intro{padding:28px 0 22px}.intro h1{letter-spacing:-1.5px}.intro p{font-size:18px}.layout{grid-template-columns:1fr}.card:first-child{padding:20px 0;border-right:0}.card:nth-child(2){padding:20px 0;border-top:1px solid var(--line)}.wide{grid-column:auto}.metrics{gap:4px}.chartwrap{height:200px}}
+.stage{background:#172746;aspect-ratio:16/9;border-radius:2px;position:relative;overflow:hidden;display:grid;place-items:center;color:#e6ebf6}.stage video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}.placeholder{position:relative;text-align:center;padding:24px;pointer-events:none;font-size:14px;letter-spacing:.02em}.placeholder:before{content:'';display:block;width:66px;height:50px;margin:0 auto 18px;border:1px solid #bbc9ed;background:radial-gradient(circle at center,transparent 0 11px,#bbc9ed 11.5px 12.5px,transparent 13px);border-radius:3px}.hidden{display:none!important}.status{display:block;color:var(--brand);font-size:12px;margin:10px 0 0;min-height:20px}.actions{margin-top:13px}.fieldrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.fieldrow label{font-size:12px;font-weight:700;color:#4e5c75}input[type=text],select{display:block;width:100%;padding:9px;border:1px solid #c9d1e1;border-radius:3px;background:white;color:var(--ink);margin-top:5px}.score{display:grid;grid-template-columns:82px 1fr 70px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #edf0f5;font-size:14px}.track{height:7px;background:#e7ebf3;overflow:hidden}.fill{height:100%;width:0%;transition:width .2s}.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:23px;padding:17px 0;border-top:2px solid var(--brand);border-bottom:1px solid var(--line)}.metric small{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:23px;line-height:1.5;color:var(--brand);letter-spacing:-.5px}.wide{grid-column:1/-1;border-top:1px solid var(--line);padding:22px 0}.chartwrap{height:235px;margin-top:12px}canvas{width:100%;height:100%;display:block}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin:15px 0 6px}.legend span:before{content:'';display:inline-block;background:var(--c);width:13px;height:3px;vertical-align:middle;margin-right:5px}.notice{font-size:13px;margin:12px 0 0;color:var(--muted);line-height:1.6}.consent{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted);margin:12px 0}.consent input{margin-top:3px;accent-color:var(--brand)}.lesson{padding:20px 23px;margin:0 0 24px;border-left:4px solid var(--brand);background:var(--bg)}.lesson h2{margin:0 0 7px;font-size:16px}.lesson p{font-size:14px;margin:0;max-width:900px}footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted);padding-top:17px;border-top:1px solid var(--line)}footer a{color:var(--brand)}@media(max-width:760px){.nav{padding:14px 18px}.identity img{width:40px;height:40px}.brand{font-size:18px}.personal{font-size:11px}main{padding:0 18px 25px}.intro{padding:28px 0 22px}.intro h1{letter-spacing:-1.5px}.intro p{font-size:18px}.layout{grid-template-columns:1fr}.card:first-child{padding:20px 0;border-right:0}.card:nth-child(2){padding:20px 0;border-top:1px solid var(--line)}.wide{grid-column:auto}.metrics{gap:4px}.chartwrap{height:200px}}
 </style>
 </head>
 <body>
@@ -24,14 +24,15 @@ h2{font-size:18px;line-height:1.35;color:var(--brand);margin:0 0 16px;font-weigh
 <div class="stage"><video id="video" muted playsinline></video><div class="placeholder" id="placeholder">Choose a webcam or video file to begin</div></div>
 <div id="fileRow" class="hidden" style="margin-top:12px"><label for="file">Choose a video</label> <input id="file" type="file" accept="video/*"></div>
 <div class="fieldrow"><label>Session ID<input id="session" type="text" placeholder="e.g. MBA-001" maxlength="64"></label><label>Sampling interval<select id="interval"><option value="500">0.5 seconds</option><option value="1000" selected>1 second</option><option value="2000">2 seconds</option></select></label></div>
+<div class="fieldrow" style="grid-template-columns:1fr;margin-top:0"><label>Expression model<select id="model"><option value="vit" selected>Vision Transformer (experimental)</option><option value="original">Original face-api.js (faster)</option></select></label></div><p class="notice" id="modelNote" style="margin-top:0">First use of the Vision Transformer downloads an 87 MB model. Processing remains on your device.</p>
 <label class="consent"><input id="consent" type="checkbox">I have permission from the person shown to analyse their facial expressions for this activity.</label>
 <div class="actions"><button id="start" disabled>Start analysis</button><button class="secondary" id="stop" disabled>Stop</button><button class="secondary" id="reset" disabled>Clear</button></div>
 <span id="status" class="status" role="status" aria-live="polite">Waiting for consent.</span>
-<p class="notice">Camera and video frames are processed in this browser. This page does not upload or record them. Model files are downloaded from a public CDN.</p>
+<p class="notice">Camera and video frames are processed in this browser. This page does not upload or record them. Model files are downloaded from public CDNs.</p>
 </section>
 <section class="card">
 <h2>What the model sees</h2>
-<p style="font-size:13px;margin-bottom:8px">Estimated scores for seven expression categories.</p>
+<p style="font-size:13px;margin-bottom:8px">Estimated scores for seven expression categories. Small scores are shown to two decimal places.</p>
 <div id="scores"></div>
 <div class="metrics"><div class="metric"><small>Top-scoring label</small><strong id="dominant" style="font-size:17px">—</strong></div><div class="metric"><small>Valid samples</small><strong id="count">0</strong></div><div class="metric"><small>Elapsed time</small><strong id="duration">0s</strong></div></div>
 <p class="notice">Model scores reflect visual patterns, not a proven measurement of someone's inner emotional state. Lighting, angle, culture and model limitations can affect results.</p>
@@ -39,10 +40,10 @@ h2{font-size:18px;line-height:1.35;color:var(--brand);margin:0 0 16px;font-weigh
 <section class="card wide">
 <div class="headerline"><h2>How expressions change over time</h2><button id="download" class="secondary" disabled>Export data (CSV)</button></div>
 <div class="legend" id="legend"></div><div class="chartwrap"><canvas id="chart" aria-label="Expression score timeline" role="img"></canvas></div>
-<p class="notice">Samples without exactly one detected face are marked as missing in the export rather than treated as zero. The graph shows the latest 120 samples.</p>
+<p class="notice">Samples without one usable face are marked as missing in the export rather than treated as zero. The expression model used is included in the CSV. The graph shows the latest 120 samples.</p>
 </section>
 </div>
-<footer><span><a href="https://tuantoddcao.github.io/" target="_blank" rel="noopener">Dr. Tuan (Todd) Cao</a></span><span>Powered by <a target="_blank" rel="noopener" href="https://github.com/justadudewhohacks/face-api.js">face-api.js</a> (MIT) · Teaching prototype</span></footer>
+<footer><span><a href="https://tuantoddcao.github.io/" target="_blank" rel="noopener">Dr. Tuan (Todd) Cao</a></span><span>Powered by <a target="_blank" rel="noopener" href="https://github.com/justadudewhohacks/face-api.js">face-api.js</a> (MIT) · <a target="_blank" rel="noopener" href="https://huggingface.co/onnx-community/vit-face-emotion-recognition-ONNX">Vision Transformer</a> (Apache-2.0)</span></footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
 <script>
@@ -52,7 +53,24 @@ const names=['happy','neutral','surprised','sad','angry','fearful','disgusted'];
 const labels=['Happy','Neutral','Surprised','Sad','Angry','Fearful','Disgusted'];
 const colors=['#1f3a93','#7b8597','#c69000','#4b79be','#b3434c','#8863aa','#517c61'];
 const MODEL='https://cdn.jsdelivr.net/gh/justadudewhohacks/face-api.js@master/weights';
-let mode='camera', rows=[], running=false, starting=false, ready=false, generation=0, stream=null, objectURL=null, timer=null, startedAt=0, config=null, loadPromise=null;
+const VIT_MODEL='onnx-community/vit-face-emotion-recognition-ONNX';
+const VIT_LIB='https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1';
+let mode='camera', rows=[], running=false, starting=false, generation=0, stream=null, objectURL=null, timer=null, startedAt=0, config=null;
+let vitPipeline=null, RawImage=null;
+const modelPromises=new Map();
+const frameCanvas=document.createElement('canvas');
+const cropCanvas=document.createElement('canvas');
+cropCanvas.width=cropCanvas.height=224;
+const vitLabels={anger:'angry',angry:'angry',disgust:'disgusted',disgusted:'disgusted',fear:'fearful',fearful:'fearful',happiness:'happy',happy:'happy',neutral:'neutral',sadness:'sad',sad:'sad',surprise:'surprised',surprised:'surprised'};
+function mapVitScores(result){
+ const scores={};
+ for(const item of result){
+  const key=vitLabels[String(item.label).toLowerCase().trim()];
+  if(key&&Number.isFinite(item.score)&&item.score>=0&&item.score<=1)scores[key]=item.score;
+ }
+ if(names.some(key=>!Number.isFinite(scores[key])))throw Error('The model did not return all seven expected expression scores.');
+ return scores;
+}
 const video=$('video');
 names.forEach((n,i)=>{
   const el=document.createElement('div');el.className='score';el.innerHTML='<span>'+labels[i]+'</span><div class="track"><div id="bar-'+n+'" class="fill" style="background:'+colors[i]+'"></div></div><span id="num-'+n+'" class="num">—</span>';$('scores').append(el);
@@ -63,35 +81,74 @@ function control(){
  const busy=running||starting;
  $('start').disabled=busy||!$('consent').checked||(mode==='file'&&!$('file').files.length);
  $('stop').disabled=!busy;$('reset').disabled=busy||!rows.length;$('download').disabled=!rows.length;
- for(const id of ['cameraMode','videoMode','session','interval','file','consent'])$(id).disabled=busy;
+ for(const id of ['cameraMode','videoMode','session','interval','file','consent','model'])$(id).disabled=busy;
 }
 function release(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}video.pause();video.srcObject=null;if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null}video.removeAttribute('src');video.load();$('placeholder').classList.remove('hidden')}
-function showScores(scores){let best=-1;names.forEach((n,i)=>{const v=scores?.[n];$('bar-'+n).style.width=Number.isFinite(v)?(v*100)+'%':'0%';$('num-'+n).textContent=Number.isFinite(v)?(v*100).toFixed(1)+'%':'—';if(Number.isFinite(v)&&(best<0||v>scores[names[best]]))best=i});$('dominant').textContent=best<0?'—':labels[best]}
+function showScores(scores){let best=-1;names.forEach((n,i)=>{const v=scores?.[n];$('bar-'+n).style.width=Number.isFinite(v)?(v*100)+'%':'0%';$('num-'+n).textContent=Number.isFinite(v)?(v*100).toFixed(2)+'%':'—';if(Number.isFinite(v)&&(best<0||v>scores[names[best]]))best=i});$('dominant').textContent=best<0?'—':labels[best]}
 function reset(){rows=[];config=null;$('count').textContent='0';$('duration').textContent='0s';showScores(null);draw();control()}
 function setMode(next){if(running||starting)return;mode=next;$('cameraMode').setAttribute('aria-pressed',String(mode==='camera'));$('videoMode').setAttribute('aria-pressed',String(mode==='file'));$('fileRow').classList.toggle('hidden',mode!=='file');$('placeholder').textContent=mode==='camera'?'Enable the camera to begin':'Choose a local video to begin';control();status('Ready when you are.')}
+$('model').onchange=()=>{
+ $('modelNote').textContent=$('model').value==='vit'?'First use of the Vision Transformer downloads an 87 MB model. Processing remains on your device.':'Original lightweight model. Useful for a faster comparison.';
+};
 $('cameraMode').onclick=()=>setMode('camera');$('videoMode').onclick=()=>setMode('file');$('consent').onchange=control;$('file').onchange=control;$('reset').onclick=()=>{reset();status('Session cleared.')};
-async function loadModels(){
- if(ready)return;
- if(!window.faceapi)throw Error('The AI library could not load. Check your internet connection and reload.');
- if(!loadPromise)loadPromise=Promise.all([faceapi.nets.tinyFaceDetector.loadFromUri(MODEL),faceapi.nets.faceExpressionNet.loadFromUri(MODEL)]).then(()=>{ready=true}).catch(e=>{loadPromise=null;throw e});
- await loadPromise;
+async function loadModels(model,token){
+ if(!window.faceapi)throw Error('The face detection library could not load. Check your internet connection and reload.');
+ if(!modelPromises.has(model)){
+  const loading=(async()=>{
+   if(model==='original'){
+    await Promise.all([faceapi.nets.tinyFaceDetector.loadFromUri(MODEL),faceapi.nets.faceExpressionNet.loadFromUri(MODEL)]);
+   }else{
+    await faceapi.nets.ssdMobilenetv1.loadFromUri(MODEL);
+    const lib=await import(VIT_LIB);
+    lib.env.allowLocalModels=false;
+    RawImage=lib.RawImage;
+    vitPipeline=await lib.pipeline('image-classification',VIT_MODEL,{
+     device:'wasm',dtype:'q8',
+     progress_callback:p=>{
+      if(token===generation&&p.status==='progress'&&Number.isFinite(p.progress)&&String(p.file||'').endsWith('.onnx'))status('Downloading expression model · '+Math.round(p.progress)+'%');
+     }
+    });
+   }
+  })().catch(e=>{modelPromises.delete(model);throw e});
+  modelPromises.set(model,loading);
+ }
+ await modelPromises.get(model);
+}
+function captureFrame(){
+ const w=video.videoWidth,h=video.videoHeight;
+ if(!w||!h)return null;
+ if(frameCanvas.width!==w||frameCanvas.height!==h){frameCanvas.width=w;frameCanvas.height=h}
+ frameCanvas.getContext('2d').drawImage(video,0,0,w,h);
+ return frameCanvas;
+}
+function cropFace(frame,box){
+ const size=Math.min(Math.max(box.width,box.height)*1.10,frame.width,frame.height);
+ if(size<48) return null;
+ const x=Math.max(0,Math.min(frame.width-size,box.x+box.width/2-size/2));
+ const y=Math.max(0,Math.min(frame.height-size,box.y+box.height/2-size/2));
+ const ctx=cropCanvas.getContext('2d',{willReadFrequently:true});
+ ctx.drawImage(frame,x,y,size,size,0,0,224,224);
+ const rgba=ctx.getImageData(0,0,224,224).data;
+ const rgb=new Uint8ClampedArray(224*224*3);
+ for(let i=0,j=0;i<rgba.length;i+=4,j+=3){rgb[j]=rgba[i];rgb[j+1]=rgba[i+1];rgb[j+2]=rgba[i+2]}
+ return new RawImage(rgb,224,224,3);
 }
 async function start(){
  if(running||starting||!$('consent').checked)return;
  if(rows.length&&!confirm('Starting a new session clears previous samples. Export first if needed. Continue?'))return;
- reset();const token=++generation;starting=true;control();status('Loading AI models…');
+ reset();const token=++generation;const selectedModel=$('model').value;starting=true;control();status('Loading AI models…');
  try{
- await loadModels();if(token!==generation)return;
+ await loadModels(selectedModel,token);if(token!==generation)return;
  status(mode==='camera'?'Requesting camera access…':'Loading video…');
  if(mode==='camera'){
  if(!navigator.mediaDevices?.getUserMedia)throw Error('Camera access needs HTTPS and a compatible browser.');
- const s=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:640},height:{ideal:480}},audio:false});
+ const s=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:1280},height:{ideal:720}},audio:false});
  if(token!==generation){s.getTracks().forEach(t=>t.stop());return}stream=s;video.srcObject=s;
  }else{objectURL=URL.createObjectURL($('file').files[0]);video.src=objectURL;}
  await video.play();if(token!==generation)return;
- $('placeholder').classList.add('hidden');config={id:$('session').value.trim()||'session-'+new Date().toISOString().replace(/[:.]/g,'-'),mode,interval:Number($('interval').value)};
+ $('placeholder').classList.add('hidden');config={id:$('session').value.trim()||'session-'+new Date().toISOString().replace(/[:.]/g,'-'),mode,model:selectedModel,interval:Number($('interval').value)};
  startedAt=performance.now();starting=false;running=true;control();status('Analysing…');tick(token);
- }catch(e){if(token===generation){stop('Unable to start: '+(e.message||e));}}
+ }catch(e){if(token===generation){stop('Unable to start: '+(e.message||e)+(selectedModel==='vit'?' · Try the original model if the download fails.':''));}}
 }
 function stop(message='Analysis stopped. Export your samples when ready.'){generation++;running=false;starting=false;clearTimeout(timer);release();control();status(message)}
 async function tick(token){
@@ -100,13 +157,27 @@ async function tick(token){
  const time=mode==='file'?video.currentTime:(performance.now()-startedAt)/1000;
  const wall=performance.now();
  try{
- const detections=await faceapi.detectAllFaces(video,new faceapi.TinyFaceDetectorOptions({inputSize:224,scoreThreshold:.5})).withFaceExpressions();
+ const frame=captureFrame();
+ if(!frame){timer=setTimeout(()=>tick(token),100);return}
+ const selectedModel=config.model;
+ let detections,scores=null,confidence=null;
+ if(selectedModel==='original'){
+  detections=await faceapi.detectAllFaces(frame,new faceapi.TinyFaceDetectorOptions({inputSize:224,scoreThreshold:.5})).withFaceExpressions();
+  if(!running||token!==generation)return;
+  if(detections.length===1){scores=Object.fromEntries(names.map(n=>[n,detections[0].expressions[n]]));confidence=detections[0].detection.score}
+ }else{
+  detections=await faceapi.detectAllFaces(frame,new faceapi.SsdMobilenetv1Options({minConfidence:.5}));
+  if(!running||token!==generation)return;
+  if(detections.length===1){
+   confidence=detections[0].score;
+   const face=cropFace(frame,detections[0].box);
+   if(face){const result=await vitPipeline(face,{top_k:7});if(!running||token!==generation)return;scores=mapVitScores(result)}
+  }
+ }
  if(!running||token!==generation)return;
- const valid=detections.length===1;
- const scores=valid?Object.fromEntries(names.map(n=>[n,detections[0].expressions[n]])):null;
- rows.push({time,faces:detections.length,confidence:valid?detections[0].detection.score:null,scores});
+ rows.push({time,faces:detections.length,confidence,scores});
  showScores(scores);$('count').textContent=rows.filter(r=>r.scores).length;$('duration').textContent=time.toFixed(1)+'s';
- status(valid?'Analysing · one face detected':detections.length?'Multiple faces detected · sample excluded':'No face detected · sample excluded');
+ status(scores?'Analysing · '+(selectedModel==='vit'?'Vision Transformer':'original model'):detections.length===1?'Face too small · move closer to the camera':detections.length?'Multiple faces detected · sample excluded':'No face detected · sample excluded');
  draw();control();
  if(mode==='file'&&video.ended){stop('Video complete. Export your samples when ready.');return}
  timer=setTimeout(()=>tick(token),Math.max(0,config.interval-(performance.now()-wall)));
@@ -124,7 +195,7 @@ function draw(){
  names.forEach((n,i)=>{ctx.strokeStyle=colors[i];ctx.fillStyle=colors[i];ctx.lineWidth=2;ctx.beginPath();let open=false;recent.forEach(row=>{const value=row.scores?.[n];if(!Number.isFinite(value)){open=false;return}if(open){ctx.lineTo(x(row.time),y(value))}else{ctx.moveTo(x(row.time),y(value));open=true}});ctx.stroke();if(recent.length===1&&Number.isFinite(recent[0].scores?.[n])){ctx.beginPath();ctx.arc(x(recent[0].time),y(recent[0].scores[n]),3,0,Math.PI*2);ctx.fill()}});
 }
 function csvCell(v){const s=String(v??'');return '"'+s.replace(/"/g,'""')+'"'}
-$('download').onclick=()=>{if(!rows.length||!config)return;const safeID=/^[=+@\-]/.test(config.id)?"'"+config.id:config.id;const headings=['session_id','source','target_interval_ms','elapsed_seconds','faces_detected','face_detection_score',...names];const lines=[headings.join(','),...rows.map(row=>[safeID,config.mode,config.interval,row.time.toFixed(3),row.faces,row.confidence?.toFixed(6)??'',...names.map(n=>row.scores?.[n]?.toFixed(6)??'')].map(csvCell).join(','))];const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='EmotionalTodd-'+config.id.replace(/[^a-z0-9_-]/gi,'_')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('download').onclick=()=>{if(!rows.length||!config)return;const safeID=/^[=+@\-]/.test(config.id)?"'"+config.id:config.id;const headings=['session_id','source','expression_model','target_interval_ms','elapsed_seconds','faces_detected','face_detection_score',...names];const lines=[headings.join(','),...rows.map(row=>[safeID,config.mode,config.model==='vit'?'vit-face-emotion-recognition-q8':'face-api.js-0.22.2',config.interval,row.time.toFixed(3),row.faces,row.confidence?.toFixed(6)??'',...names.map(n=>row.scores?.[n]?.toFixed(6)??'')].map(csvCell).join(','))];const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='EmotionalTodd-'+config.id.replace(/[^a-z0-9_-]/gi,'_')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 window.addEventListener('resize',draw);draw();control();
 </script>
 </body>
